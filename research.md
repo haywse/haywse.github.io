@@ -12,7 +12,7 @@ title: Research
 
 - Imperfect alignment, reliable similarity: score–encoder separation in multimodal contrastive learning. Seongje Hong and Wooseok Ha. _Submitted_.
 
-- A unified pairwise distribution matching framework for graph domain adaptation under structure shift. Huiyun Noh and Wooseok Ha. _Accepted to NeurIPS 2026_.
+- A unified pairwise distribution matching framework for graph domain adaptation under structure shift. Huiyun Noh and Wooseok Ha. _Accepted to NeurIPS 2026_. [arXiv:2612.06033](https://arxiv.org/abs/2612.06033).
 
 - [Distributionally robust classification for multi-source unsupervised domain adaptation.](https://openreview.net/pdf?id=RyAyH8ufGu) Seonghwi Kim, Sung Ho Jo, Wooseok Ha, and Minwoo Chae. 14th International Conference on Learning Representations (_ICLR 2026_). [arXiv:2601.21315](https://arxiv.org/abs/2601.21315).
 
